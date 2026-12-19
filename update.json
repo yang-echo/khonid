@@ -1,10 +1,10 @@
 {
-  "versionCode": 18,
-  "versionName": "1.1.7",
-  "notes": "修复单文件/批量切换与文件选择，打开自动提醒更新",
-  "downloadUrl": "https://cdn.jsdelivr.net/gh/yang-echo/khonid@main/KhonID-1.1.7.apk",
-  "sha256": "3b566117b5481700702e67f6a7fa40e44525ed48fc7e6963ebd80b69f59e63d5",
-  "minVersionCode": 0,
+  "versionCode": 19,
+  "versionName": "1.1.8",
+  "notes": "表盘预览图显示修复，QQ群弹窗优化",
+  "downloadUrl": "https://cdn.jsdelivr.net/gh/yang-echo/khonid@main/KhonID-1.1.8.apk",
+  "sha256": "18435dbd13a7ff4e3c2c37331bfcb27079a515e620f7e1a2c4a2c567333d25b8",
+  "minVersionCode": 18,
   "appStatus": "ok",
   "disabledMessage": ""
 }
