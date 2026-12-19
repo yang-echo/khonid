@@ -4,7 +4,7 @@
   "notes": "更新检测多源并行，更快更稳",
   "downloadUrl": "https://cdn.jsdelivr.net/gh/yang-echo/khonid@main/KhonID-1.2.6.apk",
   "sha256": "cc3b1fdffdc54bd92dcf824a72aa182f6fe17c6e74c48467137da89afb281d92",
-  "minVersionCode": 18,
+  "minVersionCode": 28,
   "appStatus": "ok",
   "disabledMessage": ""
 }
