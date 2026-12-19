@@ -1,7 +1,7 @@
 {
-  "versionCode": 14,
-  "versionName": "1.1.3",
-  "notes": "新增移动云盘备用下载入口",
-  "downloadUrl": "https://cdn.jsdelivr.net/gh/yang-echo/khonid@main/KhonID-1.1.3.apk",
-  "sha256": "0abbd0a4fc124f9875b7d61a77646ecc49e65a8efd2b0fba842a89ff209485a2"
+  "versionCode": 15,
+  "versionName": "1.1.4",
+  "notes": "移动云盘备用下载免提取码",
+  "downloadUrl": "https://cdn.jsdelivr.net/gh/yang-echo/khonid@main/KhonID-1.1.4.apk",
+  "sha256": "9597f9e482b1cb73c6a7389b672956093542012071c2829ce3335caa2ff2b0e3"
 }
