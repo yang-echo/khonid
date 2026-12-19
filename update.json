@@ -1,9 +1,9 @@
 {
-  "versionCode": 28,
-  "versionName": "1.2.7",
-  "notes": "策略恢复后自动解除锁定弹窗",
-  "downloadUrl": "https://cdn.jsdelivr.net/gh/yang-echo/khonid@main/KhonID-1.2.7.apk",
-  "sha256": "d57e6219068eeb731cd24e1858c30e128d646398cebc0acd52a9fe54f1937aa9",
+  "versionCode": 29,
+  "versionName": "1.2.8",
+  "notes": "更新检测多源三轮重试，连接更稳",
+  "downloadUrl": "https://cdn.jsdelivr.net/gh/yang-echo/khonid@main/KhonID-1.2.8.apk",
+  "sha256": "fbe95c52058bccee49af02df1573c88bf06780499240fff5354cae44c71c41c7",
   "minVersionCode": 18,
   "appStatus": "ok",
   "disabledMessage": ""
