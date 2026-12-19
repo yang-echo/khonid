@@ -1,7 +1,7 @@
 {
-  "versionCode": 12,
-  "versionName": "1.1.1",
-  "notes": "检查更新切换 CDN，境内外可达",
-  "downloadUrl": "https://cdn.jsdelivr.net/gh/yang-echo/khonid@main/KhonID-1.1.1.apk",
-  "sha256": "d578d5666f8e48fa2b477347c62531ffe28c6ee67039e8b75213a634e0d318f6"
+  "versionCode": 13,
+  "versionName": "1.1.2",
+  "notes": "检查更新多镜像自动切换，无需节点",
+  "downloadUrl": "https://cdn.jsdelivr.net/gh/yang-echo/khonid@main/KhonID-1.1.2.apk",
+  "sha256": "8f5e59a78c1a6c92f39ea6b054c0253d79374472f95e9f8d63f6f83eb19326fe"
 }
