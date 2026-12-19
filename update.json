@@ -1,9 +1,9 @@
 {
-  "versionCode": 24,
-  "versionName": "1.2.3",
-  "notes": "批量文件窗口、已识别状态与移除",
-  "downloadUrl": "https://cdn.jsdelivr.net/gh/yang-echo/khonid@main/KhonID-1.2.3.apk",
-  "sha256": "d0489979d850d9d9cec2614ec69d20023aa608867f3343e1f03bf895ce0af1ea",
+  "versionCode": 25,
+  "versionName": "1.2.4",
+  "notes": "批量序号、完成自动清空、更新源增加",
+  "downloadUrl": "https://cdn.jsdelivr.net/gh/yang-echo/khonid@main/KhonID-1.2.4.apk",
+  "sha256": "c1044312a6c05a11901c54002cb6cdb745cb05c22b7ac44330630a8cd397c263",
   "minVersionCode": 18,
   "appStatus": "ok",
   "disabledMessage": ""
