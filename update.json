@@ -1,7 +1,10 @@
 {
-  "versionCode": 15,
-  "versionName": "1.1.4",
-  "notes": "移动云盘备用下载免提取码",
-  "downloadUrl": "https://cdn.jsdelivr.net/gh/yang-echo/khonid@main/KhonID-1.1.4.apk",
-  "sha256": "9597f9e482b1cb73c6a7389b672956093542012071c2829ce3335caa2ff2b0e3"
+  "versionCode": 16,
+  "versionName": "1.1.5",
+  "notes": "新增批量修改、表盘预览、导航栏样式切换，官方QQ群上线",
+  "downloadUrl": "https://cdn.jsdelivr.net/gh/yang-echo/khonid@main/KhonID-1.1.5.apk",
+  "sha256": "4df1ac63767e80fd65d3238c9c9d51004472e83231234e564d653c49c49348b5",
+  "minVersionCode": 0,
+  "appStatus": "ok",
+  "disabledMessage": ""
 }
