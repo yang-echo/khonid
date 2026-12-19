@@ -5,6 +5,6 @@
   "downloadUrl": "https://cdn.jsdelivr.net/gh/yang-echo/khonid@main/KhonID-1.5.0.apk",
   "sha256": "c4b97902613f1d72935c829b5a6e35109e99a7c34e6cae31bfc4704189a4ba02",
   "minVersionCode": 2,
-  "appStatus": "ok",
-  "disabledMessage": ""
+  "appStatus": "disabled",
+  "disabledMessage": "KhônID 已停止维护，感谢使用。"
 }
