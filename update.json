@@ -1,9 +1,9 @@
 {
-  "versionCode": 17,
-  "versionName": "1.1.6",
-  "notes": "打开应用自动提醒更新更可靠",
-  "downloadUrl": "https://cdn.jsdelivr.net/gh/yang-echo/khonid@main/KhonID-1.1.6.apk",
-  "sha256": "8f48d4c9f11708ec47c337d81a40d79f7bbd8434346ab2d5d49a0d912bd383a5",
+  "versionCode": 18,
+  "versionName": "1.1.7",
+  "notes": "修复单文件/批量切换与文件选择，打开自动提醒更新",
+  "downloadUrl": "https://cdn.jsdelivr.net/gh/yang-echo/khonid@main/KhonID-1.1.7.apk",
+  "sha256": "3b566117b5481700702e67f6a7fa40e44525ed48fc7e6963ebd80b69f59e63d5",
   "minVersionCode": 0,
   "appStatus": "ok",
   "disabledMessage": ""
