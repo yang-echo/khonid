@@ -1,9 +1,9 @@
 {
-  "versionCode": 20,
-  "versionName": "1.1.9",
-  "notes": "批量列表简化，表盘预览图修复",
-  "downloadUrl": "https://cdn.jsdelivr.net/gh/yang-echo/khonid@main/KhonID-1.1.9.apk",
-  "sha256": "d2c9b4c691f9281f0c0c5003c5639d01f614380c100aef834f6abc1167096459",
+  "versionCode": 21,
+  "versionName": "1.2.0",
+  "notes": "批量页布局升级：ID策略与处理日志",
+  "downloadUrl": "https://cdn.jsdelivr.net/gh/yang-echo/khonid@main/KhonID-1.2.0.apk",
+  "sha256": "395750b5a8e658e367845094966a848a26a407773cb5beb53235413f1d69dee0",
   "minVersionCode": 18,
   "appStatus": "ok",
   "disabledMessage": ""
